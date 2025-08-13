@@ -1,0 +1,5 @@
+@import url("../src/assets/css/common.css");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
